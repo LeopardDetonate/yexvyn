@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+*.log
+*.tgz
+.npmrc
+.env
+.DS_Store
+Thumbs.db
+coverage/
+
+# Private notes and registry tokens
+PUBLISHING.md
+.mcpregistry_*
